@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi, I'm Sanjana 👋
+
+🔹 Data Analyst with 2.8 years experience  
+🔹 Skills: SQL, Python, Zoho Analytics  
+🔹 Currently Learning: PySpark, Snowflake  
+
+📌 Projects:
+- Sales Prediction Model
+- Inventory Forecasting
+- SQL Optimization Projects
 
 <!--
 **sanjanaasivasankaran-dataAnalytics/sanjanaasivasankaran-dataAnalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
